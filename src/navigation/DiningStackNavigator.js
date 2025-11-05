@@ -1,9 +1,13 @@
-import { createNativeStackNavigator } from "@react-navigation/native-stack";
-import Dining from "../components/Dining";
-import DiningDetails from "../components/DiningDetails";
+import { createNativeStackNavigator } from '@react-navigation/native-stack';
+import Dining from '../components/Dining';
+import RestaurantDetails from '../components/RestaurantDetails';
 
 const Stack = createNativeStackNavigator();
 
+/**
+ * Dining stack navigator
+ * Handles navigation between dining list and restaurant details
+ */
 export default function DiningStackNavigator() {
   return (
     <Stack.Navigator
@@ -12,7 +16,7 @@ export default function DiningStackNavigator() {
       }}
     >
       <Stack.Screen name="DiningList" component={Dining} />
-      <Stack.Screen name="DiningDetails" component={DiningDetails} />
+      <Stack.Screen name="RestaurantDetails" component={RestaurantDetails} />
     </Stack.Navigator>
   );
 }
